@@ -26,7 +26,14 @@ public class GenericUtils {
         }
     }
 
-
+    /**
+     * Calculates the sum of all elements in the array.
+     * Only subclasses of Number are allowed.
+     *
+     * @param array the array containing numeric values
+     * @param <T>   type that extends Number
+     * @return the sum as double
+     */
     public static <T extends Number> double sum(T[] array) {
         if (array == null) {
             return 0.0;
